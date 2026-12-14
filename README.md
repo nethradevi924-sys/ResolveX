@@ -142,6 +142,22 @@ flowchart LR
 
 ---
 
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Employee Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Ticket Management
+![Tickets](screenshots/tickets.png)
+
+### Admin Analytics
+![Analytics](screenshots/analytics.png)
+
+---
+
 ## Short Demonstration (End-to-End Workflow)
 
 1. **Employee Reports an Issue**: Sign in as `employee@resolvex.com` (or register a new Employee account), click **New Support Ticket**, enter a title, category (`Network`), priority (`Critical`), description, and optionally attach a diagnostic log or screenshot. The ticket is created with an `RX-XXXX` ID and `Open` status.
